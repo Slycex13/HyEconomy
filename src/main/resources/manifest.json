@@ -1,0 +1,18 @@
+{
+  "Group": "com.slycex",
+  "Name": "HyEconomy",
+  "Version": "1.0.0",
+  "Description": "Economy plugin for Hytale",
+  "Authors": [
+    {
+      "Name": "Slycex"
+    }
+  ],
+  "Main": "com.slycex.HyEconomy.EconomyPlugin",
+  "ServerVersion": "*",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "DisabledByDefault": false,
+  "IncludesAssetPack": true,
+  "SubPlugins": []
+}

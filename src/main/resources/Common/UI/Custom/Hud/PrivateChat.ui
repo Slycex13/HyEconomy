@@ -1,0 +1,16 @@
+@ChatBackground = PatchStyle(TexturePath: "ChatBackground.png");
+Group {
+  LayoutMode: Left;
+  Group #Chat {
+    Background: @ChatBackground;
+    Anchor: (Left: 20, Width: 400, Height: 500);
+    LayoutMode: Top;
+        Label #MyLabel {
+          Style: (FontSize: 20, Alignment: Center);
+          Anchor: (Top: 12);
+          Text: "HyMessage";
+          Padding: (Full: 10);
+        }
+
+  }
+}
